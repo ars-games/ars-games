@@ -14,6 +14,12 @@ Status snapshot: December 3, 2026
 
 Start with the [ARS design overview](#overview), or step into [Twin Suns](https://github.com/ars-games/Twin-Suns) through the Corovan encyclopedias and the player character booklet. This is a public preview of the design and world material. A complete playable engine has not been released here.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ars-games/Twin-Suns/4040171584dc28d824f49e806682525f944d1cfc/Media/Urhrir%20taken%20prisoner.jpg" width="480" alt="Pencil drawing of three figures, with a rope binding the central figure’s wrists." />
+</p>
+
+<p align="center"><em>Is he being freed or is he being imprisoned? In ARS, perception is everything.</em></p>
+
 ---
 
 ## Overview
