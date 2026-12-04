@@ -2,13 +2,13 @@
 
 **A four-axis role-playing architecture, symbolic programming language, interactive narrative system, and extensible game framework.**
 
-Original system designer: **Michael Stuart (m.A.R.S.)**  
+Original system designer: **Michael Stuart**  
 Project state: **Architectural consolidation**  
 Status snapshot: December 3, 2026
 
 ## Start here
 
-**ARS REDUX** is Michael Stuart’s (m.A.R.S.) original four-axis role-playing design, begun before modern language models. Body and Soul balance one another, as do Mind and Heart, with Life bringing the four together. Games can use the same foundation at different levels of mechanical detail.
+**ARS REDUX** is Michael Stuart’s original four-axis role-playing design, begun before modern language models. Body and Soul balance one another, as do Mind and Heart, with Life bringing the four together. Games can use the same foundation at different levels of mechanical detail.
 
 **ARX** brings that design into interactive storytelling. A scene can offer different choices when you return because the world has changed or your character has learned something. The Storyteller keeps track of those changes, and the storybook introduces the notation as you play.
 
@@ -454,7 +454,7 @@ The Storybook canon, normalization ledger, author decision records, orientation 
 
 ## Authorship and contribution boundaries
 
-Michael Stuart (m.A.R.S.) is the original system designer. Authorial decisions govern canon. Lattice's recorded contribution is bookkeeping and secretarial work, including transcription, organization, provenance and schema maintenance, cross-references and structural validation, with no design authorship or decision authority.
+Michael Stuart is the original system designer. Authorial decisions govern canon. Lattice's recorded contribution is bookkeeping and secretarial work, including transcription, organization, provenance and schema maintenance, cross-references and structural validation, with no design authorship or decision authority.
 
 ## Design principles
 
@@ -467,6 +467,6 @@ Michael Stuart (m.A.R.S.) is the original system designer. Authorial decisions g
 
 ---
 
-**Original system design: Michael Stuart (m.A.R.S.)**
+**Original system design: Michael Stuart**
 
 **[ BALANCE HELD ]**
