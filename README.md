@@ -6,6 +6,14 @@ Original system designer: **Michael Stuart (m.A.R.S.)**
 Project state: **Architectural consolidation**  
 Status snapshot: December 3, 2026
 
+## Start here
+
+**ARS REDUX** is Michael Stuart’s (m.A.R.S.) original four-axis role-playing design, begun before modern language models. Body and Soul balance one another, as do Mind and Heart, with Life bringing the four together. Games can use the same foundation at different levels of mechanical detail.
+
+**ARX** brings that design into interactive storytelling. A scene can offer different choices when you return because the world has changed or your character has learned something. The Storyteller keeps track of those changes, and the storybook introduces the notation as you play.
+
+Start with the [ARS design overview](#overview), or step into [Twin Suns](https://github.com/ars-games/Twin-Suns) through the Corovan encyclopedias and the player character booklet. This is a public preview of the design and world material. A complete playable engine has not been released here.
+
 ---
 
 ## Overview
